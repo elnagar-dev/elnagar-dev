@@ -28,4 +28,3 @@
 - Facebook: [Amr Elnagar](https://www.facebook.com/share/1cCdWuPTve/)
 - Instagram: [@elnagar_91](https://www.instagram.com/elnagar_91)
 - Discord: [nagarmasr](https://discord.com/users/943594443708186735)
-- YouTube: [ضحكني](https://www.youtube.com/@dahkaai123)
