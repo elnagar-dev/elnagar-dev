@@ -1,16 +1,23 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/364048358?v=4" width="150" alt="ELNAGAR" />
+</p>
 
-<!--
-**elnagar-dev/elnagar-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Amr Elnagar</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Software developer building clean, fast websites, apps and management systems.<br/>
+  Egypt 🇪🇬 &nbsp;|&nbsp; Available for freelance
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I build
+- Websites and web apps
+- Business and management systems (POS, inventory, shifts)
+- Python tools and automation
+
+### Tech I use
+`Python` `JavaScript` `HTML/CSS` `SQL` `Git`
+
+### Find me
+- YouTube: [ضحكني](https://www.youtube.com/@dahkaai123)
